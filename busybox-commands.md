@@ -4,7 +4,7 @@ tools that are ~~crossed out~~ are ones that have been written already. The firs
 
 At the bottom is busybox tools which will likely never be written due to complexity, uselessness, or other reasons. They are being kept here but separated in case somebody (including myself) wishes to make a case for why it should be written in this project.
 
-* base64
+* ~~base64~~
 * basename
 * bunzip2
 * bzcat
@@ -16,6 +16,7 @@ At the bottom is busybox tools which will likely never be written due to complex
 * clear
 * cmp
 * comm
+* cp
 * cut
 * date
 * dd
@@ -40,7 +41,7 @@ At the bottom is busybox tools which will likely never be written due to complex
 * ipcalc
 * ln
 * ~~ls~~
-* md5sum
+* ~~md5sum~~
 * mv
 * nc
 * ping
@@ -64,12 +65,13 @@ At the bottom is busybox tools which will likely never be written due to complex
 * touch
 * uniq
 * unix2dos
-* unzip
+* ~~unzip~~
 * uudecode
 * uuencode
 * ~~xxd~~
 * yes
 * zcat
+* ~~zip~~
 
 ***
 
@@ -100,7 +102,6 @@ At the bottom is busybox tools which will likely never be written due to complex
 * chvt
 * cksum
 * conspy
-
 * cpio
 * crond
 * crontab
