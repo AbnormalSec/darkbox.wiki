@@ -34,7 +34,7 @@ At the bottom is busybox tools which will likely never be written due to complex
 * gunzip
 * gzip
 * ~~head~~
-* hostname
+* ~~hostname~~
 * ip
 * ipaddr
 * ipcalc
@@ -48,7 +48,7 @@ At the bottom is busybox tools which will likely never be written due to complex
 * printf
 * ps
 * rev
-* rm
+* ~~rm~~
 * sha1sum
 * ~~sha256sum~~
 * sha3sum
@@ -100,7 +100,7 @@ At the bottom is busybox tools which will likely never be written due to complex
 * chvt
 * cksum
 * conspy
-* cp
+
 * cpio
 * crond
 * crontab
