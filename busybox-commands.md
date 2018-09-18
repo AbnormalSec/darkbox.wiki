@@ -17,9 +17,56 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * dd
 * diff
 * dirname
+* dos2unix
 * du
+* echo
 * factor
 * false
+* find
+* fold
+* free
+* grep
+* groups
+* gunzip
+* gzip
+* head
+* hostname
+* ip
+* ipaddr
+* ipcalc
+* ln
+* ls
+* md5sum
+* mv
+* nc
+* ping
+* ping6
+* printf
+* ps
+* rev
+* rm
+* sha1sum
+* sha256sum
+* sha3sum
+* sha512sum
+* sum
+* sleep
+* sort
+* tac
+* tail
+* tar
+* tee
+* telnet
+* touch
+* uniq
+* unix2dos
+* unzip
+* uudecode
+* uuencode
+* xxd
+* yes
+* zcat
+
 ***
 
 * [
@@ -34,24 +81,20 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * arping
 * ash
 * awk
-
 * blkdiscard
 * blkid
 * blockdev
 * bootchartd
 * brctl
-
 * chat
 * chattr
 * chgrp
-
 * chpasswd
 * chpst
 * chroot
 * chrt
 * chvt
 * cksum
-
 * conspy
 * cp
 * cpio
@@ -59,27 +102,20 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * crontab
 * cryptpw
 * cttyhack
-
 * dc
-
 * deallocvt
 * delgroup
 * deluser
 * depmod
 * devmem
-
 * dhcprelay
-
 * dmesg
 * dnsd
 * dnsdomainname
-
 * dpkg
 * dpkg-deb
-
 * dumpkmap
 * dumpleases
-* echo
 * ed
 * egrep
 * eject
@@ -88,9 +124,7 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * envuidgid
 * expand
 * expr
-
 * fakeidentd
-
 * fatattr
 * fbset
 * fbsplash
@@ -99,15 +133,12 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * fdisk
 * fgconsole
 * fgrep
-* find
 * findfs
 * flash_eraseall
 * flash_lock
 * flash_unlock
 * flashcp
 * flock
-* fold
-* free
 * freeramdisk
 * fsck
 * fsck.minix
@@ -120,17 +151,11 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * fuser
 * getopt
 * getty
-* grep
-* groups
-* gunzip
-* gzip
 * halt
 * hd
 * hdparm
-* head
 * hexdump
 * hostid
-* hostname
 * httpd
 * hush
 * hwclock
@@ -149,9 +174,6 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * install
 * ionice
 * iostat
-* ip
-* ipaddr
-* ipcalc
 * ipcrm
 * ipcs
 * iplink
@@ -170,7 +192,6 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * linux32
 * linux64
 * linuxrc
-* ln
 * loadfont
 * loadkmap
 * logger
@@ -180,7 +201,6 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * lpd
 * lpq
 * lpr
-* ls
 * lsattr
 * lsmod
 * lsof
@@ -194,7 +214,6 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * makedevs
 * makemime
 * man
-* md5sum
 * mdev
 * mesg
 * microcom
@@ -216,10 +235,8 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * mountpoint
 * mpstat
 * mt
-* mv
 * nameif
 * nbd-client
-* nc
 * netstat
 * nice
 * nl
@@ -235,8 +252,6 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * patch
 * pgrep
 * pidof
-* ping
-* ping6
 * pipe_progress
 * pivot_root
 * pkill
@@ -245,8 +260,6 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * poweroff
 * powertop
 * printenv
-* printf
-* ps
 * pscan
 * pstree
 * pwd
@@ -263,8 +276,6 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * renice
 * reset
 * resize
-* rev
-* rm
 * rmdir
 * rmmod
 * route
@@ -291,18 +302,12 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * setsid
 * setuidgid
 * sh
-* sha1sum
-* sha256sum
-* sha3sum
-* sha512sum
 * showkey
 * shred
 * shuf
 * slattach
-* sleep
 * smemcap
 * softlimit
-* sort
 * split
 * ssl_client
 * start-stop-daemon
@@ -311,7 +316,6 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * stty
 * su
 * sulogin
-* sum
 * sv
 * svc
 * svlogd
@@ -321,13 +325,8 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * sync
 * sysctl
 * syslogd
-* tac
-* tail
-* tar
 * taskset
 * tcpsvd
-* tee
-* telnet
 * telnetd
 * test
 * tftp
@@ -335,7 +334,6 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * time
 * timeout
 * top
-* touch
 * tr
 * traceroute
 * traceroute6
@@ -360,18 +358,13 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * uname
 * uncompress
 * unexpand
-* uniq
-* unix2dos
 * unlink
 * unlzma
 * unlzop
 * unxz
-* unzip
 * uptime
 * users
 * usleep
-* uudecode
-* uuencode
 * vconfig
 * vi
 * vlock
@@ -387,9 +380,6 @@ This is a list of all commands supported by busybox. Some may be supported, some
 * whoami
 * whois
 * xargs
-* xxd
 * xz
 * xzcat
-* yes
-* zcat
 * zcip
