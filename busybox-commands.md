@@ -10,7 +10,7 @@ At the bottom is busybox tools which will likely never be written due to complex
 * bzcat
 * bzip2
 * cal
-* cat
+* ~~cat~~
 * chmod
 * chown
 * clear
@@ -50,9 +50,9 @@ At the bottom is busybox tools which will likely never be written due to complex
 * rev
 * rm
 * sha1sum
-* sha256sum
+* ~~sha256sum~~
 * sha3sum
-* sha512sum
+* ~~sha512sum~~
 * sum
 * sleep
 * sort
@@ -67,7 +67,7 @@ At the bottom is busybox tools which will likely never be written due to complex
 * unzip
 * uudecode
 * uuencode
-* xxd
+* ~~xxd~~
 * yes
 * zcat
 
