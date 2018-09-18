@@ -4,4 +4,4 @@ Busybox shares a lot in common with Darkbox, and therefor may be used from time 
 
 The intention of Darkbox is to write the tools not to be as small and fast as possible as with Busybox, but to be secure, readable, and auditable. Incident-responders likely cannot trust the tools on a machine for fear they have been modified by a rootkit or other changes. Many incident-responders will bring copies of the GNU tools, various python and shell scripts, etc. to a machine they need to interact with, and this can get out of hand. 
 
-Darkbox is meant to be an all-in-one for these situations. run Nuikta and get a single binary. Clone the repo, or pip install. Darkbox aims to be a versatile, install how you want, run how you want project that makes forensics and rootkit detection easy.
+Darkbox is meant to be an all-in-one for these situations. run Nuitka and get a single binary. Clone the repo, or pip install. Darkbox aims to be a versatile, install how you want, run how you want project that makes forensics and rootkit detection easy.
