@@ -1,4 +1,8 @@
-This is a list of all commands supported by busybox. Some may be supported, some may not, but it gives a good goal of tools which may need writing. tools that are ~~crossed out~~ are ones that have been written already. At the bottom is a separate list of tools which will likely never be written due to complexity, uselessness, or other reasons. They are being kept here but separated in case somebody (including myself) wishes to make a case for why it should be written.
+This is a list of all commands supported by busybox. Some may be supported, some may not, but it gives a good goal of tools which may need writing. Not all tools here will be written, and not all tools that have been written will be here. Some tools may be unique to this project, or based on other tools such as metasploit.
+
+tools that are ~~crossed out~~ are ones that have been written already. The first list is sort of a TODO. Things we are, or intend to work on. If you are doing a PR, feel free to pick one and work on it.
+
+At the bottom is busybox tools which will likely never be written due to complexity, uselessness, or other reasons. They are being kept here but separated in case somebody (including myself) wishes to make a case for why it should be written in this project.
 
 * base64
 * basename
