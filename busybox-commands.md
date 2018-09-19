@@ -68,6 +68,7 @@ At the bottom is busybox tools which will likely never be written due to complex
 * ~~unzip~~
 * uudecode
 * uuencode
+* ~~wc~~
 * ~~xxd~~
 * yes
 * zcat
@@ -378,7 +379,6 @@ At the bottom is busybox tools which will likely never be written due to complex
 * wall
 * watch
 * watchdog
-* wc
 * wget
 * which
 * who
