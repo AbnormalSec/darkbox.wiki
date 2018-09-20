@@ -25,8 +25,8 @@ At the bottom is busybox tools which will likely never be written due to complex
 * dos2unix
 * du
 * echo
-* factor
-* false
+* ~~factor~~
+* ~~false~~
 * find
 * ~~fold~~
 * free
@@ -57,7 +57,7 @@ At the bottom is busybox tools which will likely never be written due to complex
 * sum
 * sleep
 * sort
-* tac
+* ~~tac~~
 * tail
 * tar
 * tee
@@ -70,7 +70,7 @@ At the bottom is busybox tools which will likely never be written due to complex
 * uuencode
 * ~~wc~~
 * ~~xxd~~
-* yes
+* ~~yes~~
 * zcat
 * ~~zip~~
 
